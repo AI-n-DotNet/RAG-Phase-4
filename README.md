@@ -222,3 +222,9 @@ The full evaluator resides in the Evaluation library and is exercised through te
 Database-side retrieval avoids transferring every embedding into application memory, but exact search can still evaluate every qualifying vector inside SQL Server.
 
 Use this repository to understand and reproduce the approach. Measure retrieval quality, latency, throughput, and resource consumption against your own workload before drawing production performance conclusions.
+
+## Enterprise SQL Server RAG Platform Assessment
+
+A **$12,500 fixed-price**, **15-business-day**, **remote** assessment of **one use case** for teams working with **C#, .NET, and SQL Server**. We assess customer workflows using customer-approved representative data, deliver a measured evaluation of retrieval and answer quality, and provide a production roadmap. This engagement is an assessment, not production implementation.
+
+[Learn more about the Enterprise SQL Server RAG Platform Assessment](https://aindotnet.com/services/sql-server-rag-assessment/).

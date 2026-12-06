@@ -227,4 +227,4 @@ Use this repository to understand and reproduce the approach. Measure retrieval 
 
 A **$12,500 fixed-price**, **15-business-day**, **remote** assessment of **one use case** for teams working with **C#, .NET, and SQL Server**. We assess customer workflows using customer-approved representative data, deliver a measured evaluation of retrieval and answer quality, and provide a production roadmap. This engagement is an assessment, not production implementation.
 
-[Learn more about the Enterprise SQL Server RAG Platform Assessment](https://aindotnet.com/services/sql-server-rag-assessment/).
+[Learn more about the Enterprise SQL Server RAG Platform Assessment](https://aindotnet.com/ai-core-applications-rag-platform-assessment/).

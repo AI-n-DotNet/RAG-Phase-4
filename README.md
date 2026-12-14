@@ -8,6 +8,16 @@ Designed for developers who already understand C#, .NET, SQL Server, and basic R
 
 This reference implementation helps .NET teams evaluate whether SQL Server can meet their RAG retrieval needs before introducing another database platform. It demonstrates implementation, answer-quality evaluation, and measured retrieval performance. Production suitability depends on each organization’s workload, access controls, and operational requirements.
 
+## Video briefing: Enterprise RAG — Evaluate Before You Invest
+
+[Watch the complete 46.5-minute technical briefing on YouTube](https://youtu.be/tbvbVokGI98).
+
+The briefing covers business requirements, existing Microsoft technology investments, custom workflows, technology economics, the reference implementation, retrieval performance benchmarks, engineering validation, and the customer-specific SQL Server RAG Platform Assessment.
+
+Three paths forward: conduct your own evaluation using this repository, engage AInDotNet for a [professional assessment](https://aindotnet.com/ai-core-applications-rag-platform-assessment/), or engage us to develop a customer-specific prototype or minimum viable product (MVP). The repository resources are freely available; independent evaluation may incur engineering, infrastructure, and AI model usage costs.
+
+**Your technology. Your workflows. Your data.** Adapt AI to your business, not your business to AI.
+
 ## Prerequisites
 
 - **SQL Server 2025 (17.x) is required.** SQL Server 2022 and earlier lack the native vector functionality used here. Updating SSMS does not upgrade the database engine.
